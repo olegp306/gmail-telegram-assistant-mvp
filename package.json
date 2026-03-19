@@ -11,7 +11,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "Gmail email assistant (MVP) with HTTP API for agent approval",
+  "description": "MVP Gmail helper: polls inbox, uses AI to flag important mail, exposes a REST API so an agent can approve replies.",
   "dependencies": {
     "better-sqlite3": "^12.8.0",
     "dotenv": "^17.3.1",
